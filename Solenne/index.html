@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="Restaurant, Food, Menu, Pricing, Contact">
+  <title>Restaurant Solenne</title>
+  <link rel="stylesheet" href="Style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre&family=Italianno&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="home">
+    <nav class="nav">
+      <ul class="nav__list">
+        <li class="nav__item"><a href="#home" class="nav__link">Main</a></li>
+        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+        <li class="nav__item"><a href="#pricing" class="nav__link">Pricing</a></li>
+        <li class="nav__item"><a href="#featured" class="nav__link">Featured</a></li>
+        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1 class="hero__title">Solenne</h1>
+      <p class="hero__offer">Today’s Special</p>
+      <p class="hero__dish">Stir fried Red Lobster <span>$99.99</span></p>
+      <a href="#pricing" class="btn">Get Now</a>
+    </div>
+  </header>
+
+  <!-- Featured Section -->
+  <main>
+    <section class="featured" id="featured">
+      <div class="featured__item">
+        <img src="img/pizza.jpg" alt="Pizza" class="featured__img">
+        <h3 class="featured__title">Pizza</h3>
+      </div>
+      <div class="featured__item">
+        <img src="img/steak.jpg" alt="Steak" class="featured__img">
+        <h3 class="featured__title">Steak</h3>
+      </div>
+      <div class="featured__item">
+        <img src="img/salad.jpg" alt="Salad" class="featured__img">
+        <h3 class="featured__title">Salad</h3>
+      </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="story" id="about">
+      <div class="story__images">
+        <img src="img/winetable.jpg" alt="Restaurant view">
+        <img src="img/servingstoryjpg.jpg" alt="Dining">
+        <img src="img/cookstoryjpg.jpg" alt="Chef at work">
+        <img src="img/hallstory.jpg" alt="placeholder">
+      </div>
+      <div class="story__content">
+        <h2 class="story__title">Our Story</h2>
+        <p class="story__text">
+            Welcome to Solenne A place where every detail is intentional, every dish thoughtfully crafted, and every moment gently celebrated.
+            Inspired by the quiet beauty of shared meals and the timeless rhythm of hospitality, Solenne offers a refined yet welcoming dining experience. Our name — drawn from the French word for solemn or ceremonial — reflects our belief that even the simplest meal can be meaningful when it’s prepared with care and enjoyed with others.
+            Whether you’re joining us for a quiet evening or a special occasion, Solenne invites you to slow down, savor the moment, and feel at home.
+        </p>
+      </div>
+    </section>
+
+
+ <!-- Pricing -->
+<section class="pricing" id="pricing">
+    <h2 class="pricing__title">Pricing</h2>
+    <div class="pricing__list">
+      <div class="pricing__item">
+        <span class="pricing__name">The Velvet Truffle Risotto</span>
+        <span class="pricing__dots"></span>
+        <span class="pricing__price">$48</span>
+      </div>
+      <div class="pricing__item">
+        <span class="pricing__name">Crimson Seared Tuna</span>
+        <span class="pricing__dots"></span>
+        <span class="pricing__price">$52</span>
+      </div>
+      <div class="pricing__item">
+        <span class="pricing__name">Foie Gras au Caramel Noir</span>
+        <span class="pricing__dots"></span>
+        <span class="pricing__price">$65</span>
+      </div>
+      <div class="pricing__item">
+        <span class="pricing__name">Gilded Bone Marrow Tartine</span>
+        <span class="pricing__dots"></span>
+        <span class="pricing__price">$58</span>
+      </div>
+      <div class="pricing__item">
+        <span class="pricing__name">Imperial Lamb Medallions</span>
+        <span class="pricing__dots"></span>
+        <span class="pricing__price">$74</span>
+      </div>
+      <div class="pricing__item">
+        <span class="pricing__name">Celestial Chocolate Sphere</span>
+        <span class="pricing__dots"></span>
+        <span class="pricing__price">$42</span>
+      </div>
+    </div>
+  </section>
+  
+
+    <!-- Our Team -->
+    <section class="team">
+      <h2 class="team__title">Our Team</h2>
+      <div class="team__list">
+        <div class="team__member">
+          <img src="img/chef1.jpg" alt="Chef Crowley">
+          <p>Crowley | Sous Chef</p>
+        </div>
+        <div class="team__member">
+          <img src="img/chef2.jpg" alt="Chef Ornstein">
+          <p>Ornstein | Chef</p>
+        </div>
+        <div class="team__member">
+          <img src="img/chef3.jpg" alt="Chef Malenia">
+          <p>Malenia | Senior Chef</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <h2 class="contact__title">Contact Us</h2>
+      <div class="contact__info">
+        <p>Address: 34 St. City Area, Downtown</p>
+        <p>Phone: +1 123 456 789</p>
+        <p>Email: info@restaurant.com</p>
+      </div>
+      <form class="contact__form">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message"></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <div class="contact__map">
+        <iframe src="https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Restaurant</p>
+  </footer>
+
+  <script>
+    // плавный скролл
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

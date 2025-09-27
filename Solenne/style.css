@@ -1,0 +1,291 @@
+
+* {
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+
+  :root {
+    --bg-dark: #111;
+    --bg-gray: #222;
+    --text-light: #fff;
+    --accent: #d4af37;
+    --font-main: 'Georgia', serif;
+  }
+  
+
+  body {
+    font-family: "Averia Serif Libre", serif;
+    background: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Italianno", cursive;
+    color: #d4af37;
+   
+  }
+  
+  section {
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #000;
+    padding: 10px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .btn:hover {
+    background: #fff;
+    color: #000;
+  }
+  
+
+  .header {
+    background: url('img/restaurant.png') no-repeat center/cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+ background-color: transparent;
+    color: var(--text-light);
+  }
+  
+  .nav {
+    background: rgba(0, 0, 0, 0.6);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+  }
+  .nav__list {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 15px;
+  }
+  .nav__item {
+    margin: 0 15px;
+  }
+  .nav__link {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .nav__link:hover {
+    color: var(--accent);
+  }
+  
+
+  .hero {
+    margin-top: 150px;
+  }
+  .hero__title {
+    font-size: 4rem;
+  }
+  .hero__dish {
+    font-size: 1.5rem;
+    margin-top: 10px;
+  }
+  .hero__dish span {
+    color: var(--accent);
+  }
+  
+
+  .featured {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: -40px;
+  }
+  .featured__item {
+    flex: 1 1 250px;
+  }
+  .featured__img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  .featured__title {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: var(--accent);
+  }
+
+  .story {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background: var(--bg-gray);
+    padding: 60px 40px;
+  }
+  .story__images {
+    flex: 1 1 45%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .story__images img {
+    width: 100%;
+    border-radius: 5px;
+  }
+  .story__content {
+    flex: 1 1 45%;
+    padding: 20px;
+    text-align: left;
+  }
+  .story__title {
+    font-size: 2rem;
+    color: var(--accent);
+    margin-bottom: 15px;
+  }
+  
+  .pricing {
+    position: relative;
+    padding: 80px 20px;
+    text-align: center;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.7);
+    overflow: hidden; 
+  }
+  
+  .pricing::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("img/pricing.png") no-repeat center center / cover;
+    opacity: 0.4;
+    z-index: -1;
+  }
+  
+  .pricing__title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+  
+  .pricing__list {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  .pricing__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 15px 0;
+    font-size: 1.2rem;
+  }
+  
+  .pricing__name {
+    flex: 1;
+    text-align: left;
+  }
+  
+  .pricing__dots {
+    flex: 2;
+    border-bottom: 1px dotted #aaa;
+    margin: 0 10px;
+  }
+  
+  .pricing__price {
+    flex: 0;
+    text-align: right;
+    font-weight: bold;
+  }
+  
+  .team {
+    background: var(--bg-gray);
+  }
+  .team__title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  .team__list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  .team__member img {
+    width: 200px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  
+  .contact {
+    background: var(--bg-dark);
+    text-align: center;
+  }
+  .contact__title {
+    font-size: 2rem;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+  .contact__info {
+    margin-bottom: 20px;
+  }
+  .contact__form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    margin: 0 auto 30px;
+  }
+  .contact__form input,
+  .contact__form textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+  }
+  .contact__form button {
+    cursor: pointer;
+  }
+  
+  .footer {
+    background: var(--bg-gray);
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+  }
+  
+  @media (max-width: 768px) {
+    .hero__title {
+      font-size: 2.5rem;
+    }
+    .story {
+      flex-direction: column;
+      text-align: center;
+    }
+    .story__content {
+      text-align: center;
+    }
+    .pricing__table {
+      width: 95%;
+      font-size: 1rem;
+    }
+    .team__list {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  
